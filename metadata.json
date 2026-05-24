@@ -1,0 +1,6 @@
+{
+  "name": "NavbatCore",
+  "description": "Multi-Tenant Real-Time Queue Management Infrastructure for large-scale medical networks (Akfa Medline).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
